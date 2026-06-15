@@ -36,5 +36,3 @@ function RouteComponent() {
     </main>
   );
 }
-//? to add links between pages, use the Link component with the to property
-// Link is from TanStack Router

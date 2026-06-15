@@ -11,15 +11,7 @@ export const Route = createFileRoute('/product/$id')({
   },
 });
 
-// const productList = [
-//   { id: 1, name: 'Football' },
-//   { id: 2, name: 'Hat' },
-//   { id: 3, name: 'Cool Shoes' },
-// ];
-
 function RouteComponent() {
-  // accessing the parameter from the route
-  //const { id } = Route.useParams();
   // data fetched from the loader
   const { product } = Route.useLoaderData();
 
